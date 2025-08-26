@@ -3,7 +3,7 @@ server:
 
 logging:
   level:
-    co.com.pragma: DEBUG
+    co.com.crediya: DEBUG
     org.springframework.web: DEBUG
     reactor.netty: DEBUG
 

@@ -1,4 +1,4 @@
-package co.com.pragma.api;
+package co.com.crediya.api;
 
 import io.swagger.v3.oas.annotations.OpenAPIDefinition;
 import io.swagger.v3.oas.annotations.info.Contact;

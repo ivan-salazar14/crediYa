@@ -4,7 +4,7 @@ server:
 
 spring:
   application:
-    name: template
+    name: crediya
   webflux:
     base-path: /
   devtools:
@@ -12,10 +12,17 @@ spring:
       enabled: false
   profiles:
     active: local
-
+  r2dbc:
+    url: r2dbc:postgresql://localhost:5432/crediya
+    username: postgres
+    driver: org.postgresql.r2dbc.PostgresqlR2dbcDriver
+    host: localhost
+    port: 5432
+    database: crediya
+    password: postgres
 logging:
   level:
-    co.com.pragma: DEBUG
+    co.com.crediya: DEBUG
     org.springframework.web: DEBUG
 
 springdoc:

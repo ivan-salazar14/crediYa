@@ -14,7 +14,9 @@ subprojects {
     apply plugin: 'io.spring.dependency-management'
     apply plugin: 'info.solidsoft.pitest'
 
-    compileJava.dependsOn validateStructure
+    afterEvaluate {
+        compileJava.dependsOn validateStructure
+    }
 
     java {
         sourceCompatibility = JavaVersion.VERSION_21
@@ -29,10 +31,9 @@ subprojects {
 
     dependencies {
         implementation 'io.projectreactor:reactor-core'
-        implementation 'io.projectreactor.addons:reactor-extra'
-
+        implementation 'io.projectreactor.addons:reactor-extra'        
         testImplementation 'io.projectreactor.tools:blockhound-junit-platform:1.0.13.RELEASE'
-
+        implementation 'javax.validation:validation-api:2.0.1.Final'
         testImplementation 'io.projectreactor:reactor-test'
         testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
         testImplementation 'org.springframework.boot:spring-boot-starter-test'
@@ -54,7 +55,7 @@ subprojects {
     test.finalizedBy(project.tasks.jacocoTestReport)
 
     pitest {
-        targetClasses = ['co.com.pragma.*']
+        targetClasses = ['co.com.crediya.*']
         excludedClasses = []
         excludedTestClasses = []
         pitestVersion = '1.20.1'
