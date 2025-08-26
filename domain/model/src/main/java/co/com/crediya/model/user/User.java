@@ -5,7 +5,6 @@ import java.util.Date;
 
 import lombok.AllArgsConstructor;
 import lombok.Getter;
-//import lombok.NoArgsConstructor;
 import lombok.Setter;
 
 import javax.validation.constraints.Min;
@@ -43,13 +42,4 @@ public class User {
     @Max(value = 15000000, message = "Base salary must not exceed 15,000,000")
     private Long salary_base;  
 
-    public User() {
-        this.id = BigInteger.ZERO;
-        this.name = "";
-        this.email = "";
-        this.datebirth = new Date();
-        this.phone = "";
-        this.address = "";
-        this.salary_base = 0L;
-    }
 }

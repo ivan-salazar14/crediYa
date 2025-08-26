@@ -33,5 +33,4 @@ sonar {
         property "sonar.externalIssuesReportPaths", "build/issues.json"
     }
 }
-
 apply from: './main.gradle'

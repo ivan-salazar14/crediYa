@@ -12,7 +12,7 @@ buildCache {
     }
 }
 
-rootProject.name = 'template'
+rootProject.name = 'crediya'
 
 include ':app-service'
 include ':model'
